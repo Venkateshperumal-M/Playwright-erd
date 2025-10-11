@@ -12,7 +12,7 @@ public class tryu
 	                    System.out.print("  ");
 	                }
 	            }
-	            System.out.println();
+	           System.out.println();
 	        }
 	}
 }
