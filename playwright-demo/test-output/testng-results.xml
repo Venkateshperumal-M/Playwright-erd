@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-03T15:29:32 IST" name="Default suite" finished-at="2026-03-03T15:29:49 IST" duration-ms="17265">
+    <groups>
+    </groups>
+    <test started-at="2026-03-03T15:29:32 IST" name="Default test" finished-at="2026-03-03T15:29:49 IST" duration-ms="17265">
+      <class name="Practice.DDTfromEXCEL">
+        <test-method is-config="true" signature="open()[pri:0, instance:Practice.DDTfromEXCEL@6c64cb25]" started-at="2026-03-03T15:29:32 IST" name="open" finished-at="2026-03-03T15:29:43 IST" duration-ms="10493" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="main(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Practice.DDTfromEXCEL@6c64cb25]" started-at="2026-03-03T15:29:43 IST" name="main" data-provider="cred" finished-at="2026-03-03T15:29:49 IST" duration-ms="6269" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Venkatesh]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[M]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Test@1243]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[1.23456789E9]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Hello,Hi]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Coimbatore]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- main -->
+      </class> <!-- Practice.DDTfromEXCEL -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

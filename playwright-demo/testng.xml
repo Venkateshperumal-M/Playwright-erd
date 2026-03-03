@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="ParallelSuite" parallel="classes" thread-count="3">
+
+    <test name="SocialMediaTests">
+        <classes>
+            <class name="Basic.Demo_QA_Copy_Paste"/>
+            <class name="Basic.Flipkart"/>
+            <class name="Basic.navigatemultiplepage"/>
+        </classes>
+    </test>
+
+</suite>
